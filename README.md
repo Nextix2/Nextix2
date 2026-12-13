@@ -9,7 +9,7 @@ I enjoy building projects, experimenting with new technologies, and improving my
 ---
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=lua,python,c,cpp,js,ts,react,rust,robloxstudio&perline=8&theme=dark" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=lua,python,js,ts,react,rust,robloxstudio&perline=8&theme=dark" alt="Skills" />
 </div>
 
 ---
