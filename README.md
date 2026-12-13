@@ -1,6 +1,28 @@
-Hi, I'm Nextix. I'm a lua / luau (roblox lua mainly) programmer, python and I'm learning C and C++. I also know a bit about TypeScript, ReactJS, JS and Rust.
+## 🚀 About Me
 
-You can contact me using discord (ne_tix) or via my email (contact.nextix@gmail.com)
+I'm a **Lua / Luau developer** and **Python programmer**, mainly focused on Roblox development.
 
+I'm currently learning **C and C++**, while also exploring **JavaScript, TypeScript, React, and Rust**.
 
-Baiii
+I enjoy building projects, experimenting with new technologies, and improving my programming skills.
+
+---
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=lua,python,c,cpp,js,ts,react,rust,robloxstudio&perline=8&theme=dark" alt="Skills" />
+</div>
+
+---
+
+## 📫 Contact Me
+
+- 💬 Discord → **ne_tix**
+- 📧 Email → [**contact.nextix@gmail.com**](mailto:contact.nextix@gmail.com)
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=Nextix2&style=flat-square&color=blue)
+
+</div>
